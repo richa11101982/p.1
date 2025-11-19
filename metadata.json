@@ -1,0 +1,5 @@
+{
+  "name": "MemeGen AI",
+  "description": "An AI-powered meme generator featuring Magic Captions using Gemini 3 Pro and visual remixing with Gemini 2.5 Flash Image.",
+  "requestFramePermissions": []
+}
